@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<style>
+
+body {
+    background-image: url('https://tse3.mm.bing.net/th/id/OIP.eXIqDcOJnu5toVJMa0bdwwHaEb?rs=1&pid=ImgDetMain&o=7&rm=3');
+    font-size: 15px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #7b7b87;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#margen {
+    background-color: rgb(94, 89, 173);
+    width: 300px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h2 {
+    color: #141313;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #0f0e0e;
+    font-weight: bold;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+input:focus {
+    border: 1px solid #ad1457;
+}
+
+#btnIngresar {
+    width: 100%;
+    padding: 12px;
+    background-color: #c0b0b7;
+    color: rgb(7,7,11);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#btnRegistrar {
+    width: 100%;
+    padding: 12px;
+    background-color: #983962;
+    color: rgb(16,16,164);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#registrar{
+    width:50%;
+    padding:12px;
+    background:#2b8c4a;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+#btnRegistrar:hover {
+    background-color: #7b1fa2;
+}
+#registrar:hover {
+    background-color: #1b5e20;
+}
+#btnIngresar:hover {
+    background-color: #1cc462;
+}
+#btnVolver{
+    width: 50%;
+    padding: 12px;
+    background-color: aqua;
+    color: rgb(7,7,11);
+    border: none;
+    border-radius: 5px;
+}
+
+#mensaje {
+    margin-top: 15px;
+    font-size: 0.9em;
+}
+
+</style>
+</head>
+
+<body>
+
+<img src="" alt="">
+
+<div id="margen">
+
+<!-- LOGIN -->
+<div id="login">
+
+<h2>Login</h2>
+
+<label for="usuario">Usuario</label>
+<input type="text" id="usuario">
+
+<label for="password">Contraseña</label>
+<input type="password" id="password">
+
+<p id="mensaje"></p>
+
+<div id="rosa-container" style="font-size:50px;"></div>
+<!-- este es boton para ingresar ver bien el id para no equivocarse en PRIMERO.JS-->
+<button id="btnIngresar">Entrar</button>
+
+<p>No tienes cuenta?</p>
+<!-- este es boton para registrar ver bien el id para no equivocarse en PRIMERO.JS-->
+<button id="btnRegistrar">Registrarse</button>
+
+</div>
+
+
+<!-- REGISTRO -->
+<div id="registro" style="display:none;">
+
+<h2>Registro</h2>
+
+<label for="nuevoNombre">Ingresa tu nombre</label>
+<input type="text" id="nuevoNombre">
+
+<label for="nuevaContraseña">Ingresa tu contraseña</label>
+<input type="password" id="nuevaContraseña">
+
+<!-- este es boton para registrar ver bien el id para no equivocarse en PRIMERO.JS-->
+<button id="registrar">Registrar</button>
+
+<br><br>
+<button id="btnVolver">regresar</button>
+
+</div>
+
+</div>
+
+<script src="primero.js"></script>
+
+</body>
+</html>
